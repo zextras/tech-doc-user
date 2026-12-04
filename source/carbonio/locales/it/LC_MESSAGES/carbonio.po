@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Zextras Carbonio 24.5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-30 16:02+0100\n"
-"PO-Revision-Date: 2026-10-30 16:43+0000\n"
+"PO-Revision-Date: 2026-12-05 18:17+0000\n"
 "Last-Translator: Fabio Francescone <fabio.francescone@zextras.com>\n"
 "Language-Team: Italian <https://translate.zextras.tools/projects/"
 "documentation/carbonio-user-guide/it/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.11.1\n"
 "Generated-By: Babel 2.16.0\n"
 
 #: ../../advanced_email_management/toc.rst:7
@@ -7745,7 +7745,7 @@ msgstr "``**text**`` — ``__text__``"
 
 #: ../../chat/toc.rst:294
 msgid "**Italic**"
-msgstr "*🇮🇹 Italiano*"
+msgstr "**Italic**"
 
 #: ../../chat/toc.rst:295
 msgid "Displays text in italics"

@@ -176,6 +176,94 @@ To add new members to an ongoing video meeting, you need to send them the link t
 
 This will copy the link to access your room to your clipboard. You can paste it anywhere (such as in a chat) by right-clicking and selecting Paste, or by using the keyboard shortcut CTRL+V on Windows or command+V on macOS.
 
+Removing a User from a Meeting
+==============================
+
+This section explains how moderators can remove a participant from an
+ongoing meeting using the **Remove from meeting** option. This feature
+allows moderators to exclude internal or external participants without
+ending the meeting or moving to another room.
+
+Only moderators can remove participants from group meetings and virtual
+rooms.
+
+Remove a Participant from a Meeting
+-----------------------------------
+
+To remove a participant from an ongoing meeting:
+
+#. Open the **Participants** panel.
+
+#. Locate the participant you want to remove.
+
+#. Click the **three dots** next to the participant's name.
+
+#. Select **Remove from meeting**. A confirmation dialog appears.
+
+#. Review the confirmation message and click **YES**, **REMOVE** to
+   confirm.
+
+#. Alternatively, click **NO**, **CANCEL** or close the dialog to cancel
+   the operation.
+
+Once the removal is successful, a confirmation notification appears:
+"Participant's name has been removed from the meeting."
+
+Behaviour After Removing a Participant
+--------------------------------------
+
+The behaviour after removal depends on the meeting type:
+
+Group Meeting
+-------------
+
+*  The participant is immediately removed from the meeting.
+
+*  They see a notification stating that a moderator removed them and can
+   close the tab.
+
+*  The remaining participants can continue the discussion.
+  
+.. image:: /img/remove-user-meeting.png
+            :align: center
+            :width: 100%
+
+
+Virtual Room
+------------
+*  The participant is immediately removed from the virtual room.
+
+*  They must re-enter through the waiting room to join again.
+
+*  They see a notification stating that a moderator removed them and can
+   close the tab.
+
+*  The remaining participants can continue the discussion in the virtual
+   room.
+
+.. image:: /img/remove-user-virtual.png
+            :align: center
+            :width: 100%
+
+
+Additional Information
+----------------------
+
+*  Only moderators can use the **Remove from meeting** option. Regular
+   participants can access only the **Pin video** action from the More
+   menu.
+
+*  Moderators can remove both internal and external participants.
+
+*  A participant can be removed even while sharing their screen or
+   recording.
+
+*  If a moderator removes another moderator, the removed moderator is
+   excluded from the meeting but remains a member of the room.
+
+*  Removing a participant does not end the meeting for the remaining
+   participants.
+
 Accessing Chat History During a Video Meeting
 ==================================================
 

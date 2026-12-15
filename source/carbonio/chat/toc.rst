@@ -302,8 +302,8 @@ The Chat supports the following inline and block formatting options:
      - ``` code ``` 
 
        .. image:: /img/inline-code.png
-          :align: left
-          :width: 50%
+          :align: center
+          :width: 80%
 
    * - **Link with custom label**
      - Converts supported link syntax into clickable links
@@ -334,6 +334,14 @@ The Chat supports the following inline and block formatting options:
         .. image:: /img/monospaced-code.png
            :align: left
            :width: 70%
+     -  ' ' '
+        code 
+        ' ' '
+      
+      
+             .. image:: /img/monospaced-code.png
+                :align: left
+                :width: 50%
 
 
 Unsupported Formatting

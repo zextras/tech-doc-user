@@ -167,7 +167,9 @@ Groups allow for group conversations with at least three attendees. You can crea
 7.	Click **NEW GROUP**.
 
 
-Now this group is added to your list.
+The group is now added to your chat list.
+
+You can now start a group meeting by opening the group chat and clicking **START MEETING**.
 
 Once you have created and selected a group, you can start typing your message in the bottom text box. You can also add emojis and attach files to your message. Press Enter on Windows or Return on macOS to send the message.
 

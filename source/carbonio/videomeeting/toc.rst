@@ -98,6 +98,24 @@ To invite other members to a room, you need to have its link. To obtain the URL 
 This will copy the link to access the room to your clipboard. You can paste it anywhere (such as in a chat) by right-clicking and selecting Paste, or by using the keyboard shortcut CTRL+V on Windows or command+V on macOS.
 Alternatively, you can enter your room and copy the URL of the page from the address bar of your browser, then send it to your colleagues.
 
+Entering a Group Meeting
+========================
+
+You can enter a group meeting from an existing group chat. To join a
+meeting, follow these steps:
+
+#. Select the **Chats** feature from the left sidebar.
+
+#. Select the group chat in which you want to start or join a meeting.
+
+#. Click the **START MEETING** icon to enter the virtual room associated with
+   the group.
+
+#. Allow access to your microphone and camera, if prompted.
+
+You are now in the group meeting and can start interacting with other
+participants.
+
 Holding A Video Call with A Member
 ===========================================
 

@@ -98,6 +98,28 @@ To invite other members to a room, you need to have its link. To obtain the URL 
 This will copy the link to access the room to your clipboard. You can paste it anywhere (such as in a chat) by right-clicking and selecting Paste, or by using the keyboard shortcut CTRL+V on Windows or command+V on macOS.
 Alternatively, you can enter your room and copy the URL of the page from the address bar of your browser, then send it to your colleagues.
 
+Entering a Group Meeting
+========================
+
+You can enter a group meeting from an existing group chat. To join a
+meeting, follow these steps:
+
+#. Select the **Chats** feature from the left sidebar.
+
+#. Select the group chat in which you want to start or join a meeting.
+
+#. Click the **START MEETING** icon to enter the virtual room associated with
+   the group.
+
+#. Allow access to your microphone and camera, if prompted.
+
+ 
+You are now in the group meeting and can start interacting with other
+participants.
+
+.. note:: 
+   You cannot link a meeting group to an appointment. You can only associate a virtual room with an appointment.
+
 Holding A Video Call with A Member
 ===========================================
 
@@ -175,6 +197,94 @@ To add new members to an ongoing video meeting, you need to send them the link t
 2.	Copy the URL of the page from the address bar of your browser.
 
 This will copy the link to access your room to your clipboard. You can paste it anywhere (such as in a chat) by right-clicking and selecting Paste, or by using the keyboard shortcut CTRL+V on Windows or command+V on macOS.
+
+Removing a User from a Meeting
+==============================
+
+This section explains how moderators can remove a participant from an
+ongoing meeting using the **Remove from meeting** option. This feature
+allows moderators to exclude internal or external participants without
+ending the meeting or moving to another room.
+
+Only moderators can remove participants from group meetings and virtual
+rooms.
+
+Remove a Participant from a Meeting
+-----------------------------------
+
+To remove a participant from an ongoing meeting:
+
+#. Open the **Participants** panel.
+
+#. Locate the participant you want to remove.
+
+#. Click the **three dots** next to the participant's name.
+
+#. Select **Remove from meeting**. A confirmation dialog appears.
+
+#. Review the confirmation message and click **YES**, **REMOVE** to
+   confirm.
+
+#. Alternatively, click **NO**, **CANCEL** or close the dialog to cancel
+   the operation.
+
+Once the removal is successful, a confirmation notification appears:
+"Participant's name has been removed from the meeting."
+
+Behaviour After Removing a Participant
+--------------------------------------
+
+The behaviour after removal depends on the meeting type:
+
+Group Meeting
+-------------
+
+*  The participant is immediately removed from the meeting.
+
+*  They see a notification stating that a moderator removed them and can
+   close the tab.
+
+*  The remaining participants can continue the discussion.
+  
+.. image:: /img/remove-user-meeting.png
+            :align: center
+            :width: 100%
+
+
+Virtual Room
+------------
+*  The participant is immediately removed from the virtual room.
+
+*  They must re-enter through the waiting room to join again.
+
+*  They see a notification stating that a moderator removed them and can
+   close the tab.
+
+*  The remaining participants can continue the discussion in the virtual
+   room.
+
+.. image:: /img/remove-user-virtual.png
+            :align: center
+            :width: 100%
+
+
+Additional Information
+----------------------
+
+*  Only moderators can use the **Remove from meeting** option. Regular
+   participants can access only the **Pin video** action from the More
+   menu.
+
+*  Moderators can remove both internal and external participants.
+
+*  A participant can be removed even while sharing their screen or
+   recording.
+
+*  If a moderator removes another moderator, the removed moderator is
+   excluded from the meeting but remains a member of the room.
+
+*  Removing a participant does not end the meeting for the remaining
+   participants.
 
 Accessing Chat History During a Video Meeting
 ==================================================

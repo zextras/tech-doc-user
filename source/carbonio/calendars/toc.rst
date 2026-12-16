@@ -171,6 +171,66 @@ To automatically add received appointments to your calendar:
 
 Now, if a colleague sends you an invitation for a meeting or appointment, it will be automatically added to your calendar.
 
+Proposing a New Date and Time for an Appointment
+================================================
+
+If you are an attendee and cannot attend an appointment at the
+scheduled time, you can propose an alternative date and time to the
+organizer. Carbonio Calendars provides a dedicated **Propose new
+time** modal that allows you to submit your proposal without modifying
+the original appointment details.
+
+Follow these steps to propose a new date and time:
+
+1. Open the appointment from your mail.
+
+2. Click **PROPOSE NEW TIME**. The **Propose new time**
+   modal appears.
+
+   .. image:: /img/propose-new-time.png
+                :class: bordered-image
+                :align: center
+                :width: 100%
+
+
+3. Review the appointment details displayed in the read-only fields:
+
+   * **Event title:** Displays the appointment title.
+
+   * **Original date and time:** Displays the currently scheduled date
+     and time.
+
+   .. image:: /img/propose-new-time-modal.png
+                :class: bordered-image
+                :align: center
+                :width: 100%
+
+4. Under **New date and time**, specify your proposed schedule:
+
+   * **Start date and time:** Select the proposed start date and time.
+
+   * **End date and time:** Select the proposed end date and time.
+
+5. Review the help text below the date and time fields: *Only the
+   organizer of this appointment will receive your proposal.* This
+   confirms that your proposal will be sent exclusively to the
+   organizer, not to other attendees.
+
+6. Click :bdg-primary:`SEND PROPOSAL` to submit your proposed date and
+   time.
+
+A success snackbar appears, confirming that your proposal has been
+submitted.
+
+To discard your proposal without sending it, click **Cancel** or the
+**X** icon in the modal header. The modal closes without saving the
+proposed changes.
+
+.. note:: Proposing a new time does not modify the original
+   appointment or its other details. Only the organizer receives your
+   proposed date and time.
+
+
 Working with Shared Calendars
 =============================
 

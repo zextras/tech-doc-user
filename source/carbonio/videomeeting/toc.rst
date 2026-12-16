@@ -113,8 +113,12 @@ meeting, follow these steps:
 
 #. Allow access to your microphone and camera, if prompted.
 
+ 
 You are now in the group meeting and can start interacting with other
 participants.
+
+.. note:: 
+   You cannot link a meeting group to an appointment. You can only associate a virtual room with an appointment.
 
 Holding A Video Call with A Member
 ===========================================

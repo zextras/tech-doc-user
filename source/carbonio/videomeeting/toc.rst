@@ -214,18 +214,22 @@ Remove a Participant from a Meeting
 
 To remove a participant from an ongoing meeting:
 
-#. Open the **Participants** panel.
+1. Open the **Participants** panel.
 
-#. Locate the participant you want to remove.
+.. image:: /img/participant.png
+            :align: center
+            :width: 100%
 
-#. Click the **three dots** next to the participant's name.
+2. Locate the participant you want to remove.
 
-#. Select **Remove from meeting**. A confirmation dialog appears.
+3. Click the **three dots** next to the participant's name.
 
-#. Review the confirmation message and click **YES**, **REMOVE** to
+4. Select **Remove from meeting**. A confirmation dialog appears.
+
+5. Review the confirmation message and click **YES**, **REMOVE** to
    confirm.
 
-#. Alternatively, click **NO**, **CANCEL** or close the dialog to cancel
+6. Alternatively, click **NO**, **CANCEL** or close the dialog to cancel
    the operation.
 
 Once the removal is successful, a confirmation notification appears:

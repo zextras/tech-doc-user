@@ -71,6 +71,47 @@ You can utilize the checkbox labeled **Exclude this calendar when reporting the 
                 :align: center
                 :width: 100%
 
+
+New Time Format Setting
+=======================
+
+Carbonio Calendars lets you choose between 12-hour and 24-hour time
+formats. Your choice applies throughout the Calendars module, including
+work hours, appointments, date pickers, and event cards.
+
+Changing the time format
+------------------------
+
+To change the time format in Calendars:
+
+1. Click the **Settings** icon in the left sidebar.
+
+2. Open **Calendars** from the left sidebar.
+
+3. Go to the **General** section.
+
+4. Find the **Time format** option.
+     
+       .. image:: /img/new-time-zone.png
+                :align: center
+                :width: 100%
+
+5. Select a format from the dropdown menu:
+
+   * **12-Hour (AM/PM):** Displays time with AM and PM notation (for
+     example, 2:00 PM).
+
+   * **24-Hour (e.g. 14:00):** Displays time in 24-hour notation (for
+     example, 14:00).
+
+6. Calendars saves your selection as a preference and applies it
+   throughout the module.
+
+   Time format option in Carbonio Calendars General settings.
+
+.. note:: The default time format is **12-Hour (AM/PM)**, which
+   preserves the existing display behavior.
+
 Setting a Color for a Calendar
 ==============================
 

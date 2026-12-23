@@ -278,6 +278,74 @@ The default sorting mode automatically arranges emails based on their dates.
 
 .. _dateformat:
 
+Managing Folder Colors
+======================
+
+Carbonio allows you to customize the colors of your Mail folders. You can
+choose from the available preset colors or define a custom color.
+
+Using different colors helps you distinguish folders more easily. You can
+combine the name and color of each folder to identify it at a glance.
+
+Choosing a Color for a Folder
+-----------------------------
+
+When creating or editing a folder, you can select a color from the
+available preset colors or define a custom one.
+
+Selecting a Preset Color
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+To select a preset color:
+
+#. Open the **Mail** application.
+
+#. To create a folder, open the folder menu and select the option to
+   create a new folder. To edit an existing folder, open its context
+   menu and select **Edit**. For example, when editing the Sent folder,
+   the **Edit Sent Properties** window opens.
+
+#. Select one of the available color swatches.
+
+#. Save or confirm your changes.
+
+  .. image:: /img/choose-color.png
+        :class: bordered-image
+        :align: center
+        :width: 100%
+
+Choosing a Custom Color
+~~~~~~~~~~~~~~~~~~~~~~~
+
+To define a custom color:
+
+#. Open the **Mail** application.
+
+#. To create a folder, open the folder menu and select the option to
+   create a new folder. To edit an existing folder, open its context
+   menu and select **Edit**. For example, when editing the Sent folder,
+   the **Edit Sent Properties** window opens.
+
+#. In the color selection section, click the **+** icon next to the
+   preset color swatches. The custom color picker opens.
+
+#. Adjust the hue and saturation to select your preferred color.
+   Alternatively, enter an exact HEX color code in the input field.
+
+#. Click :bdg-primary:`CHOOSE` to confirm your selection. The custom color is added
+   to the available color swatches.
+
+#. Save or confirm the folder changes.
+
+  .. image:: /img/custom-color.png
+        :class: bordered-image
+        :align: center
+        :width: 100%
+
+.. note:: If you click outside the custom color picker or click the
+   **+** icon again while the picker is open, the selection is canceled.
+   The custom color is not added to the swatch row.
+
 Emails date format
 ==================
 

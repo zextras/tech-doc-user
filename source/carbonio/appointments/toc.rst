@@ -216,3 +216,71 @@ After selecting one of the four buttons, the invitation email will automatically
 If you don't choose any of the four options, the appointment will be automatically saved in your calendar as a tentative appointment with an icon indicating that you are not yet confirmed for the appointment.
 You can later choose one of the four options by double-clicking on the appointment in your calendar and selecting **Accept**, **Tentative**, **Decline** or **Propose new time** from the drop-down menu.
 You can also choose to **Delete** the appointment from your calendar without responding to the invitation.
+
+Printing Appointments
+=====================
+
+Carbonio Calendars allows you to print individual appointments directly
+from the calendar grid, appointment summary view, and search results.
+
+You can use this feature to obtain a printed copy of an appointment or
+save it as a PDF. The **Print** action is available from the
+appointment's actions menu.
+
+Printing an Appointment
+-----------------------
+
+To print an appointment, follow these steps:
+
+#. Locate the appointment using one of the following methods:
+
+   * **Calendar grid:** Open Calendars from the left sidebar and locate
+     the appointment.
+
+   * **Summary view:** Click the appointment in the calendar to display
+     its summary.
+
+   * **Search results:** Search for the appointment and open it from the
+     results.
+
+#. Open the appointment's actions menu:
+
+   * **Calendar grid:** Right-click the appointment card, or click the
+     three dots in the top-right corner of the appointment card.
+
+        .. image:: /img/print-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 100%
+
+   * **Summary view:** Open the **Instance** dropdown menu for recurring
+     appointments. For non-recurring appointments, use the actions
+     dropdown.
+
+        .. image:: /img/print-instances.png
+                :class: bordered-image
+                :align: center
+                :width: 100%
+
+   * **Search results:** Click the three dots in the top-right corner of
+     the appointment displayer.
+
+        .. image:: /img/print-search.png
+                :class: bordered-image
+                :align: center
+                :width: 100%
+
+#. Select **Print**. The printable page opens in a new browser tab,
+   followed by the system print dialog.
+
+#. Choose the required printer or select the option to save the
+   appointment as a PDF.
+
+#. Confirm the print operation.
+
+Only the selected occurrence is printed. Printing an entire recurring
+series is not supported.
+
+.. note:: The **Print** action is available from the calendar grid,
+   summary view, and search results. It is not available when viewing an
+   entire recurring series.

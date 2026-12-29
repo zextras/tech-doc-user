@@ -146,18 +146,6 @@ To share an address book:
 #.  Tick the *Send notification about this share* checkbox and add a note for the message.
 #.	Click the **SHARE FOLDER** button.
 
-
-Assigning a Color to an Address Book
-====================================
-
-To assign a color to an address book:
-
-#.	Select the **Contacts** from your left sidebar.
-#.	In the Navigation Panel, right-click the address book you wish to edit.
-#.	Select **Edit address book** from the drop-down menu. A new window appears.
-#.	Select the desired color from the **Select Color field**.
-#.	Click the **EDIT** button.
-
 Deleting an Address Book
 ========================
 
@@ -167,6 +155,81 @@ To delete an address book:
 #.	In the Navigation Panel, right-click the address book you wish to delete.
 #.	Select **Delete address book** from the drop-down menu.
 #.	Click the **DELETE** button to confirm.
+
+Choosing a Color for an Address Book
+====================================
+
+Carbonio allows you to customize the colors of your Contacts address
+books. You can choose from the available preset colors or define a custom
+color to personalize your address books.
+
+Using different colors helps you distinguish address books more easily.
+You can combine the name and color of each item to identify it at a
+glance.
+
+Selecting a Preset Color
+------------------------
+
+#. Open the **Contacts**.
+
+#. To create an address book, select the option to create a new address
+   book. To edit an existing one, open its context menu and select
+   **Edit**.
+
+#. For example, when editing the Emailed Contacts, a window named **Edit
+   Emailed Contact’s Properties** opens.
+
+#. Select one of the available preset color swatches.
+
+#. **Save** or confirm your changes.
+
+.. image:: /img/address-book-color.png
+                    :class: bordered-image
+                    :align: center
+                    :width: 100%
+
+Choosing a Custom Color
+-----------------------
+
+To assign a custom color to an address book:
+
+#. Open the **Contacts**.
+
+#. To create an address book, select the option to create a new address
+   book. To edit an existing one, open its context menu and select
+   **Edit**.
+
+#. For example, when editing the Emailed Contacts, a window named **Edit
+   Emailed Contact’s Properties** opens.
+
+#. Select one of the available preset color swatches.
+
+#. Save or confirm your changes.
+
+#. Click the **+** icon next to the preset color swatches.
+
+#. Adjust the hue and saturation to select a color, or enter its HEX code
+   directly.
+
+#. Click :bdg-primary:`CHOOSE` to confirm the color.
+
+#. The selected custom color is added to the swatch row.
+
+#. Save or confirm the address book changes.
+
+.. image:: /img/address-book-custom-color.png
+                    :class: bordered-image
+                    :align: center
+                    :width: 100%
+
+.. note::
+
+   * Clicking outside the custom color picker or clicking the **+** icon
+     again while it is open cancels the selection without applying
+     changes.
+
+   * Custom colors are saved and retained when you create or update
+     folders and address books.
 
 Creating a Contact Group
 ========================

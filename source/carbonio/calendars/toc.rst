@@ -6,9 +6,9 @@
  Working with Calendars 
 ========================
 
-  .. image:: /img/calendars.png
-                :align: center
-                :width: 100%
+.. image:: /img/calendars.png
+   :align: center
+   :width: 100%
 
 You can utilize the |product| Calendar feature to effectively manage your appointments, meetings, and events. Additionally, |product| enables you to share your calendars with colleagues or friends.
 
@@ -67,9 +67,9 @@ To create a calendar:
 
 You can utilize the checkbox labeled **Exclude this calendar when reporting the free/busy times** when creating the calendar if you prefer not to include events from this specific calendar when |product| reports your availability to colleagues. This feature is particularly useful when creating calendars for personal use, ensuring that your availability for meetings is accurately reflected without disclosing details of events from this calendar.
 
-  .. image:: /img/new-calendar1.png
-                :align: center
-                :width: 100%
+.. image:: /img/new-calendar1.png
+   :align: center
+   :width: 100%
 
 
 New Time Format Setting
@@ -92,9 +92,9 @@ To change the time format in Calendars:
 
 4. Find the **Time format** option.
      
-       .. image:: /img/new-time-zone.png
-                :align: center
-                :width: 100%
+.. image:: /img/new-time-zone.png
+   :align: center
+   :width: 100%
 
 5. Select a format from the dropdown menu:
 
@@ -168,9 +168,9 @@ To view multiple calendars in your timetable:
 1.	Select the **Calendars** from your left sidebar.
 2.	In the Navigation Panel, click on the calendars you wish to display on your timetable to toggle their visibility on or off.
 
-  .. image:: /img/multiple-calendar.png
-                :align: center
-                :width: 100%
+.. image:: /img/multiple-calendar.png
+   :align: center
+   :width: 100%
 
 Setting Start of the Week
 =========================
@@ -231,7 +231,7 @@ Follow these steps to propose a new date and time:
    .. image:: /img/propose-new-time.png
                 :class: bordered-image
                 :align: center
-                :width: 100%
+                :width: 70%
 
 
 3. Review the appointment details displayed in the read-only fields:
@@ -244,7 +244,7 @@ Follow these steps to propose a new date and time:
    .. image:: /img/propose-new-time-modal.png
                 :class: bordered-image
                 :align: center
-                :width: 100%
+                :width: 70%
 
 4. Under **New date and time**, specify your proposed schedule:
 
@@ -426,9 +426,9 @@ How to subscribe using a URL
 #. Access **Carbonio Webmail** → **Calendars**.
 #. Right-click **Calendar**, then select **Add external calendars**.
 
-  .. image:: /img/add-external-calendar.png
-                :align: center
-                :width: 70%
+.. image:: /img/add-external-calendar.png
+   :align: center
+   :width: 70%
 
 #. In **Type**, select **ICS** from the drop-down list.
 #. In **Calendar URL**, enter the **ICS URL** of the calendar you want to subscribe to.
@@ -441,9 +441,9 @@ How to subscribe using a URL
 #. Choose a color in **Select Color**.
 #. Click **Add**.
 
-  .. image:: /img/config-ics-calendar.png
-                :align: center
-                :width: 70%
+.. image:: /img/config-ics-calendar.png
+   :align: center
+   :width: 70%
 
 
 If the URL is valid, the calendar appears in your list as a subscribed calendar.
@@ -529,6 +529,101 @@ Availability
 
 This feature is available without administrative configuration. No setup is required to enable subscribed ICS calendars for users.
 
+Excluding an ICS Calendar from Free/Busy Reporting
+==================================================
+
+When subscribing to an external calendar using an ICS URL, you can choose
+whether its events are considered when reporting your availability
+(free/busy times).
+
+The **Exclude this calendar when reporting the free/busy times** option
+allows you to exclude an ICS calendar from free/busy calculations. This
+is useful when you want to keep external calendar events visible without
+having them affect your reported availability.
+
+Adding an ICS Calendar
+----------------------
+
+To subscribe to an external calendar using an ICS URL:
+
+#. Open **Calendars** from the left sidebar.
+
+#. In the left panel, expand your account and then the **Calendars**
+   section.
+
+#. Right-click **Calendar** and select **Add external calendars**. A new
+   window appears.
+
+   .. image:: /img/add-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Select **ICS** as the calendar type.
+
+#. Enter the ICS calendar URL in the **Calendar URL** field.
+
+#. Enter a name for the calendar.
+
+#. Choose a color for the calendar.
+
+#. To exclude the calendar from free/busy reporting, select the **Exclude
+   this calendar when reporting the free/busy times** checkbox.
+
+   * **Unchecked (default):** Events in the subscribed calendar are
+     included when reporting your free/busy times.
+
+   * **Checked:** Events in the subscribed calendar are excluded when
+     reporting your free/busy times.
+
+   .. image:: /img/exclude-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Click **Add** to subscribe to the calendar.
+
+The subscribed calendar appears in the left panel with a link icon.
+
+Changing the Free/Busy Reporting Setting
+----------------------------------------
+
+You can change whether an existing ICS calendar is included in free/busy
+reporting.
+
+#. Open **Calendars** from the left sidebar.
+
+#. In the left panel, locate the subscribed ICS calendar.
+
+#. Right-click the calendar and select **Edit calendar**. The calendar
+   settings appear.
+
+   .. image:: /img/edit-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Locate the **Exclude this calendar when reporting the free/busy
+   times** checkbox below the color options.
+
+#. Update the checkbox according to your preference:
+
+   * Select the checkbox to exclude the calendar from free/busy
+     reporting.
+
+   * Clear the checkbox to include the calendar in free/busy reporting.
+
+#. Click **Save changes** to apply the new setting.
+
+You can reopen **Edit calendar** to verify the saved setting.
+
+.. note::
+
+   Changing this option affects only free/busy reporting. It does not
+   remove the subscribed calendar or hide its events from your calendar
+   view.
+
+
 Add a CalDAV external calendar
 ==============================
 The **Add external calendars** feature allows you to connect a calendar from an external **CalDAV** service to Zextras. 
@@ -552,8 +647,8 @@ To add an external calendar:
 9. Click **Add**.
 
 .. image:: /img/caldav-external-calendar.png
-                :align: center
-                :width: 70%
+   :align: center
+   :width: 60%
                 
 .. note::
 

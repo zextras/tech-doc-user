@@ -529,6 +529,101 @@ Availability
 
 This feature is available without administrative configuration. No setup is required to enable subscribed ICS calendars for users.
 
+Excluding an ICS Calendar from Free/Busy Reporting
+==================================================
+
+When subscribing to an external calendar using an ICS URL, you can choose
+whether its events are considered when reporting your availability
+(free/busy times).
+
+The **Exclude this calendar when reporting the free/busy times** option
+allows you to exclude an ICS calendar from free/busy calculations. This
+is useful when you want to keep external calendar events visible without
+having them affect your reported availability.
+
+Adding an ICS Calendar
+----------------------
+
+To subscribe to an external calendar using an ICS URL:
+
+#. Open **Calendars** from the left sidebar.
+
+#. In the left panel, expand your account and then the **Calendars**
+   section.
+
+#. Right-click **Calendar** and select **Add external calendars**. A new
+   window appears.
+
+   .. image:: /img/add-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Select **ICS** as the calendar type.
+
+#. Enter the ICS calendar URL in the **Calendar URL** field.
+
+#. Enter a name for the calendar.
+
+#. Choose a color for the calendar.
+
+#. To exclude the calendar from free/busy reporting, select the **Exclude
+   this calendar when reporting the free/busy times** checkbox.
+
+   * **Unchecked (default):** Events in the subscribed calendar are
+     included when reporting your free/busy times.
+
+   * **Checked:** Events in the subscribed calendar are excluded when
+     reporting your free/busy times.
+
+   .. image:: /img/exclude-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Click **Add** to subscribe to the calendar.
+
+The subscribed calendar appears in the left panel with a link icon.
+
+Changing the Free/Busy Reporting Setting
+----------------------------------------
+
+You can change whether an existing ICS calendar is included in free/busy
+reporting.
+
+#. Open **Calendars** from the left sidebar.
+
+#. In the left panel, locate the subscribed ICS calendar.
+
+#. Right-click the calendar and select **Edit calendar**. The calendar
+   settings appear.
+
+   .. image:: /img/edit-calendar.png
+                :class: bordered-image
+                :align: center
+                :width: 80%
+
+#. Locate the **Exclude this calendar when reporting the free/busy
+   times** checkbox below the color options.
+
+#. Update the checkbox according to your preference:
+
+   * Select the checkbox to exclude the calendar from free/busy
+     reporting.
+
+   * Clear the checkbox to include the calendar in free/busy reporting.
+
+#. Click **Save changes** to apply the new setting.
+
+You can reopen **Edit calendar** to verify the saved setting.
+
+.. note::
+
+   Changing this option affects only free/busy reporting. It does not
+   remove the subscribed calendar or hide its events from your calendar
+   view.
+
+
 Add a CalDAV external calendar
 ==============================
 The **Add external calendars** feature allows you to connect a calendar from an external **CalDAV** service to Zextras. 
